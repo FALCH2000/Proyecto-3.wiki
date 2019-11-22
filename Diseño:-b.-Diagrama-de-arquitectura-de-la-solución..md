@@ -1,0 +1,1 @@
+![](https://github.com/FALCH2000/Proyecto-3/blob/master/Diagrama%20de%20arquitectura.png)
