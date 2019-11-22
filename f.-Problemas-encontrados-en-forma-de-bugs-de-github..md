@@ -1,0 +1,3 @@
+Problema 1: Al iniciar el proyecto intente usar git para manejar de código, sin embargo ejecute ciertos comandos los cuales ocasionaron que se eliminara parte del código que ya tenía escrito y al cual no le tenía respaldo. 
+
+El comando fue: git reset –hard, que no permite recuperar el código perdido. Luego al pasar a usar github integrado en el IDE, no hubo más perdida de código y la manera gráfica me pareció más eficaz que estar ingresando comandos en git.
